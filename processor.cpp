@@ -7,7 +7,7 @@
 #include "globals.h"
 #include "memory"
 #include "instruction.h"
-#include "hardware.h"
+#include "processor.h"
 
 
 memory::memory(uint8_t *bios, std::size_t bios_size, std::size_t size_of_memory_in_megabytes, uint32_t page_size_in_512_bytes){
